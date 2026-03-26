@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="WebStudio SiteGen 8.2.0"><title>Sté Mehbi Ikhouan Auto École — auto ecole à Khouribga</title><meta name="description" content="Pédagogie claire, planning flexible, et accompagnement jusqu&#x27;à la réussite."><meta property="og:title" content="Sté Mehbi Ikhouan Auto École — auto ecole à Khouribga"><meta property="og:description" content="Pédagogie claire, planning flexible, et accompagnement jusqu&#x27;à la réussite."><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Driving-school_sri-lanka.jpg/1920px-Driving-school_sri-lanka.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap");</style><style>:root{--bg:#121310;--fg:#F5F0EE;--mut:rgba(245,240,238,0.45);--line:rgba(121,153,45,0.18);--acc:#79992D;--acc2:#5B751C;--card:rgba(255,255,255,0.04);--fh:'Raleway', ui-serif, Georgia, serif;--fb:'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;--r:22px;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 10% 10%, var(--card), transparent 60%),radial-gradient(900px 520px at 90% 20%, rgba(255,255,255,.06), transparent 62%),var(--bg);color:var(--fg);font-family:var(--fb);-webkit-font-smoothing:antialiased}
+
+header{position:fixed;inset:0 0 auto 0;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 6vw;z-index:60;transition:all .25s}
+header.sc{background:rgba(7,16,24,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--fh);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;font-size:22px}
+.burger{display:none;gap:6px;flex-direction:column;background:transparent;border:0;padding:8px;cursor:pointer}
+.burger span{width:22px;height:2px;background:var(--fg);border-radius:2px;opacity:.85}
+.nav{display:flex;align-items:center;gap:10px}
+.nav a{text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);padding:10px 10px;border-radius:999px;transition:all .2s}
+.nav a:hover{color:var(--fg);background:rgba(255,255,255,.06)}
+.nav .navcta{background:var(--acc);color:#000;font-weight:900}
+
+.hero{min-height:100vh;padding:120px 6vw 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:end}
+.h1{font-family:var(--fh);font-size:clamp(58px,8vw,110px);line-height:.88;margin:0;letter-spacing:.02em}
+.h1 span{color:var(--acc)}
+.sub{margin-top:14px;color:var(--mut);line-height:1.85;max-width:62ch}
+
+.punch{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border-radius:16px;padding:12px 14px;font-weight:900;letter-spacing:.06em;font-size:12px;border:1px solid var(--line);color:var(--fg);background:rgba(255,255,255,.03);transition:transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.acc{background:var(--acc);color:#000;border-color:transparent}
+
+.panel{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:16px}
+.panelimg{height:190px;border-radius:18px;border:1px solid var(--line);background-size:cover;background-position:center;overflow:hidden;margin-bottom:12px;position:relative}
+.panelimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.46))}
+.k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.badge{border:1px solid var(--line);border-radius:18px;padding:12px;background:rgba(0,0,0,.12)}
+.badge b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc2)}
+.badge span{display:block;margin-top:6px;color:var(--mut);line-height:1.7;font-size:12px}
+
+section{padding:76px 6vw;border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+.h2{font-family:var(--fh);font-size:clamp(28px,3vw,54px);margin:0 0 10px}
+.p{color:var(--mut);line-height:1.85;max-width:74ch}
+
+.pricing{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
+.plan{grid-column:span 4;border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
+.plan h3{margin:0;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.price{margin-top:10px;font-family:var(--fh);font-size:24px;color:var(--acc)}
+.plan p{margin:10px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
+
+.table{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(0,0,0,.18)}
+.tr{display:grid;grid-template-columns:1fr auto 1.2fr;gap:12px;padding:12px 14px;border-top:1px solid var(--line);align-items:baseline}
+.tr:first-child{border-top:0}
+.tr span{color:var(--acc);font-weight:950}
+.tr i{font-style:normal;color:var(--mut);font-size:12px}
+
+.zone{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:8px 10px;color:var(--mut);font-size:12px;background:rgba(255,255,255,.03)}
+
+.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
+.card{grid-column:span 4;background:rgba(0,0,0,.18);border:1px solid var(--line);border-radius:22px;padding:16px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;inset:-40% -40% auto auto;width:220px;height:220px;background:radial-gradient(circle at 30% 30%, var(--card), transparent 70%)}
+.card b{display:block;font-size:14px}
+.card p{margin:8px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
+.card .m{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--mut);font-size:12px}
+
+.steps{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
+.step{grid-column:span 3;border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
+.step b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.step p{margin:8px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
+
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.t{border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
+.t blockquote{margin:0;line-height:1.8;color:var(--fg);font-size:13px}
+.t figcaption{margin-top:10px;color:var(--mut);font-size:12px}
+
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
+.gal a{grid-column:span 3;border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:pointer;position:relative}
+.gal img{width:100%;height:180px;object-fit:cover;display:block;transform:scale(1.02);transition:transform .35s}
+.gal a:hover img{transform:scale(1.08)}
+.gal a span{position:absolute;inset:auto 10px 10px auto;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.18);padding:7px 10px;border-radius:999px;font-size:12px}
+
+.faqs{display:grid;gap:10px;margin-top:14px}
+.faq{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(0,0,0,.18)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;background:transparent;border:0;color:var(--fg);padding:14px 16px;cursor:pointer;font-weight:900;letter-spacing:.06em}
+.faq-q i{font-style:normal;color:var(--mut)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.faq-a>div{padding:0 16px 16px;color:var(--mut);line-height:1.8;font-size:13px}
+
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;margin-top:22px}
+.box{border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.map{grid-column:1 / -1;border:1px solid var(--line);border-radius:22px;overflow:hidden;min-height:320px;background:rgba(0,0,0,.18);margin-top:12px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.form input,.form textarea,.form select{width:100%;padding:12px;border-radius:16px;border:1px solid var(--line);background:rgba(0,0,0,.18);color:var(--fg);font:inherit;margin-top:8px}
+.form textarea{min-height:96px;resize:vertical}
+.form button{margin-top:12px;width:100%;border:0;background:var(--acc);color:#000;padding:12px 14px;border-radius:16px;font-weight:950;cursor:pointer}
+
+[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+[data-reveal].in{opacity:1;transform:none}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:200}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:86vh;border-radius:14px;border:1px solid var(--line)}
+#lb button{position:absolute;top:18px;right:18px;background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:10px 12px;cursor:pointer}
+
+@media (max-width: 980px){
+  .hero{grid-template-columns:1fr;}
+  .pricing .plan{grid-column:span 6}
+  .cards .card{grid-column:span 6}
+  .steps .step{grid-column:span 6}
+  .tgrid{grid-template-columns:1fr;}
+  .contact{grid-template-columns:1fr;}
+  .gal a{grid-column:span 4}
+}
+@media (max-width: 720px){
+  .burger{display:flex}
+  .nav{position:fixed;inset:70px 12px auto 12px;display:none;flex-direction:column;align-items:stretch;background:rgba(7,16,24,.88);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:12px}
+  .nav.open{display:flex}
+  .pricing .plan{grid-column:span 12}
+  .cards .card{grid-column:span 12}
+  .steps .step{grid-column:span 12}
+  .gal a{grid-column:span 6}
+}
+
+[data-reveal]{opacity:1;transform:none}
+.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+.js [data-reveal].in{opacity:1;transform:none}
+/* ---- Design system (spacing, hierarchy, readability) ---- */
+:root{
+  --space-1:.25rem;   /* 4px */
+  --space-2:.5rem;    /* 8px */
+  --space-3:.75rem;   /* 12px */
+  --space-4:1rem;     /* 16px */
+  --space-5:1.25rem;  /* 20px */
+  --space-6:1.5rem;   /* 24px */
+  --space-7:2rem;     /* 32px */
+  --space-8:2.5rem;   /* 40px */
+  --space-9:3rem;     /* 48px */
+  --space-10:3.5rem;  /* 56px */
+  --space-11:4rem;    /* 64px */
+  --space-12:5rem;    /* 80px */
+  --lh-body:1.75;
+  --lh-tight:1.05;
+  --lh-mid:1.2;
+  --max-text:68ch;
+  --wrap-pad:clamp(16px, 4vw, 36px);
+}
+body{line-height:var(--lh-body);text-rendering:optimizeLegibility}
+p, .p, .sub{line-height:var(--lh-body);max-width:var(--max-text)}
+h1,h2,h3,.h1,.h2,.h3{line-height:var(--lh-tight);letter-spacing:.01em}
+h1,.h1{font-weight:700}
+h2,.h2{font-weight:650}
+h3,.h3{font-weight:650}
+section .wrap{padding-inline:var(--wrap-pad)}
+.stack > * + *{margin-top:var(--space-4)}
+#contact .contact{gap:var(--space-6);align-items:start}
+#contact .contact > div,
+#contact .contact form,
+#contact .contact .box{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:calc(var(--r) + 6px);
+  padding:var(--space-6);
+}
+#contact label{display:block;font-size:11px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+#contact input,#contact textarea,#contact select{
+  width:100%;
+  padding:12px 14px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.03);
+  color:var(--fg);
+  font:inherit;
+}
+#contact input:focus,#contact textarea:focus,#contact select:focus{
+  outline:2px solid color-mix(in srgb, var(--acc) 55%, transparent);
+  border-color:var(--acc);
+}
+#contact .btn{margin-top:var(--space-3)}
+/* ---- Layout variants (visual diversity) ---- */
+:root{
+  --section-pad: 96px;
+  --btn-r: 14px;
+  --btn-pad-y: 12px;
+  --btn-pad-x: 22px;
+  --card-shadow: 0 18px 50px rgba(0,0,0,.18);
+}
+body.layout-v0{ --section-pad: 88px; --btn-r: 12px; --card-shadow: 0 16px 44px rgba(0,0,0,.18); }
+body.layout-v1{ --section-pad: 110px; --btn-r: 999px; --btn-pad-x: 28px; --card-shadow: 0 22px 70px rgba(0,0,0,.22); }
+body.layout-v2{ --section-pad: 80px; --btn-r: 10px; --card-shadow: 0 12px 30px rgba(0,0,0,.14); }
+body.layout-v3{ --section-pad: 100px; --btn-r: 18px; --card-shadow: 0 20px 60px rgba(0,0,0,.20); }
+body.layout-v4{ --section-pad: 120px; --btn-r: 6px;  --card-shadow: 0 14px 40px rgba(0,0,0,.16); }
+body.layout-v5{ --section-pad: 92px; --btn-r: 20px; --btn-pad-x: 26px; --card-shadow: 0 24px 60px rgba(0,0,0,.20); }
+body.layout-v6{ --section-pad: 70px; --btn-r: 4px;  --btn-pad-x: 20px; --card-shadow: 0 10px 24px rgba(0,0,0,.14); }
+body.layout-v7{ --section-pad: 130px; --btn-r: 14px; --btn-pad-x: 30px; --card-shadow: 0 26px 70px rgba(0,0,0,.22); }
+body.layout-v8{ --section-pad: 84px; --btn-r: 24px; --btn-pad-x: 24px; --card-shadow: 0 12px 36px rgba(0,0,0,.18); }
+section{ padding-top: var(--section-pad); padding-bottom: var(--section-pad); }
+.btn, .btn-main, .btn-hero, .btn-primary, .bp, .bo{
+  border-radius: var(--btn-r)!important;
+  padding: var(--btn-pad-y) var(--btn-pad-x)!important;
+}
+.card, .tile, .feature, .prop-card, .room-card, .glass, .panel{
+  box-shadow: var(--card-shadow);
+  border-radius: calc(var(--r) + 2px);
+}
+
+.layout-v0 .btn,.layout-v0 button{border-radius:12px}
+.layout-v1 .btn,.layout-v1 button{border-radius:999px}
+.layout-v2 .btn,.layout-v2 button{border-radius:6px}
+.layout-v3 .btn,.layout-v3 button{border-radius:16px}
+.layout-v4 .btn,.layout-v4 button{border-radius:10px}
+.layout-v5 .btn,.layout-v5 button{border-radius:22px}
+.layout-v6 .btn,.layout-v6 button{border-radius:4px}
+.layout-v7 .btn,.layout-v7 button{border-radius:14px}
+.layout-v8 .btn,.layout-v8 button{border-radius:26px}
+
+.layout-v1 h1{letter-spacing:.02em}
+.layout-v2 h1{text-transform:uppercase;letter-spacing:.08em}
+.layout-v3 h1{font-style:italic}
+.layout-v5 h1{text-transform:uppercase;letter-spacing:.06em}
+.layout-v6 h1{font-weight:900}
+.layout-v7 h1{font-style:italic;letter-spacing:.03em}
+.layout-v8 h1{letter-spacing:.01em}
+
+.layout-v1 .wrap{max-width:1160px}
+.layout-v2 .wrap{max-width:980px}
+.layout-v3 .wrap{max-width:1100px}
+.layout-v5 .wrap{max-width:1200px}
+.layout-v6 .wrap{max-width:960px}
+.layout-v7 .wrap{max-width:1120px}
+.layout-v8 .wrap{max-width:1040px}
+
+.layout-v2 section{padding-top:96px;padding-bottom:96px}
+.layout-v3 section{padding-top:72px;padding-bottom:72px}
+.layout-v5 section{padding-top:120px;padding-bottom:120px}
+.layout-v6 section{padding-top:68px;padding-bottom:68px}
+.layout-v7 section{padding-top:102px;padding-bottom:102px}
+.layout-v8 section{padding-top:84px;padding-bottom:84px}
+
+.layout-v4 .card,.layout-v4 .scard,.layout-v4 .tcard{box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.layout-v1 .card,.layout-v1 .scard,.layout-v1 .tcard{box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.layout-v5 .card,.layout-v5 .scard,.layout-v5 .tcard{box-shadow:0 26px 70px rgba(0,0,0,.22)}
+.layout-v6 .card,.layout-v6 .scard,.layout-v6 .tcard{box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.layout-v7 .card,.layout-v7 .scard,.layout-v7 .tcard{box-shadow:0 20px 52px rgba(0,0,0,.20)}
+.layout-v8 .card,.layout-v8 .scard,.layout-v8 .tcard{box-shadow:0 14px 34px rgba(0,0,0,.18)}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Sté Mehbi Ikhouan Auto École", "address": {"@type": "PostalAddress", "streetAddress": "V3VM+9MV, Khouribga", "addressLocality": "Khouribga", "addressCountry": "MA"}, "telephone": "+212523498689", "openingHours": "Lun–Sam 9h–20h"}</script><script>window.__sectionOrder=["loading", "hero", "marquee", "about_teaser", "services", "special", "testimonials", "gallery", "stats", "contact"];window.__sectionKeep=["hero", "marquee", "about_teaser", "services", "special", "testimonials", "gallery", "stats", "contact"];</script></head><body id="top" class="mode-education" data-seed=\"3112749367\"><header><a class="logo" href="#top">Sté Mehbi Ikhouan Auto École</a><button class="burger" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button><nav class="nav" data-nav><a href="#contact">Inscription</a><a class="navcta" href="#contact">Contact</a></nav></header><section class="hero"><div><div class="k">auto ecole · Khouribga</div><h1 class="h1" data-reveal>Permis &amp; formations à Khouribga <span>PRÊT</span></h1><p class="sub" data-reveal>Pédagogie claire, planning flexible, et accompagnement jusqu&#x27;à la réussite.</p><div class="k" style="margin-top:10px" data-reveal>5.0/5 · 1 avis</div><div class="punch" data-reveal><a class="btn acc" href="#contact">S&#x27;inscrire</a><a class="btn" href="https://wa.me/212523498689?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations." target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.google.com/maps/search/V3VM+9MV,+Khouribga" target="_blank" rel="noopener">Itinéraire</a></div></div><div class="panel" data-reveal><div class="panelimg" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Driving-school_sri-lanka.jpg/1920px-Driving-school_sri-lanka.jpg');" data-bg="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Driving-school_sri-lanka.jpg/1920px-Driving-school_sri-lanka.jpg|https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E"></div><div class="k">Points forts</div><div class="badges"><div class="badge" data-reveal><b>Planning</b><span>Flexible</span></div><div class="badge" data-reveal><b>Moniteurs</b><span>Pédagogues</span></div><div class="badge" data-reveal><b>Code</b><span>Accompagné</span></div><div class="badge" data-reveal><b>Suivi</b><span>Jusqu&#x27;au permis</span></div></div></div></section><section id="formations"><div class="wrap"><h2 class="h2">Formations</h2><p class="p">On fait simple: on explique, puis on exécute proprement.</p><div class="cards"><article class="card" data-reveal><b>Code</b><p>Cours + séries, méthode claire et régulière.</p><div class="m"><span class="pill">Planning</span><span class="pill">Khouribga</span></div></article><article class="card" data-reveal><b>Conduite</b><p>Progressive, axes réels, objectifs par séance.</p><div class="m"><span class="pill">Suivi</span><span class="pill">Khouribga</span></div></article><article class="card" data-reveal><b>Forfaits</b><p>Formules lisibles, heures et options.</p><div class="m"><span class="pill">MAD</span><span class="pill">Khouribga</span></div></article><article class="card" data-reveal><b>Évaluation</b><p>Point de départ et plan d&#x27;entraînement.</p><div class="m"><span class="pill">Départ</span><span class="pill">Khouribga</span></div></article></div></div></section><section id="tarifs"><div class="wrap"><h2 class="h2">Tarifs</h2><p class="p">Des repères clairs pour décider vite. Confirmation sur WhatsApp avant validation.</p><div class="pricing"><div class="plan" data-reveal><h3>Pack Code</h3><div class="price">À partir de 600 MAD</div><p>Cours + séries + suivi.</p><a class="btn acc" href="#contact">Demander</a></div><div class="plan" data-reveal><h3>Pack Conduite</h3><div class="price">À partir de 1800 MAD</div><p>Heures + progression.</p><a class="btn acc" href="#contact">Demander</a></div><div class="plan" data-reveal><h3>Pack Complet</h3><div class="price">À partir de 2600 MAD</div><p>Code + conduite + accompagnement.</p><a class="btn acc" href="#contact">Demander</a></div></div></div></section><section id="zone"><div class="wrap"><h2 class="h2">Zone</h2><p class="p">Selon disponibilité et distance. Dites-nous votre quartier.</p><div class="zone" data-reveal><span class="chip" data-reveal>Centre-ville</span><span class="chip" data-reveal>Quartiers proches</span><span class="chip" data-reveal>Zone industrielle</span><span class="chip" data-reveal>Périphérie</span><span class="chip" data-reveal>Sur demande</span></div></div></section><section id="process"><div class="wrap"><h2 class="h2">Comment ça se passe</h2><p class="p">Un déroulé simple, sans perte de temps.</p><div class="steps"><div class="step" data-reveal><b>Étape 1</b><p><strong>Évaluation</strong> — Niveau, contraintes, objectifs.</p></div><div class="step" data-reveal><b>Étape 2</b><p><strong>Planning</strong> — Créneaux + rythme réaliste.</p></div><div class="step" data-reveal><b>Étape 3</b><p><strong>Pratique</strong> — Conduite progressive, points clés.</p></div><div class="step" data-reveal><b>Étape 4</b><p><strong>Examen</strong> — Préparation et accompagnement.</p></div></div></div></section><section id="galerie"><div class="wrap"><h2 class="h2">Galerie</h2><p class="p">Quelques photos pour vous projeter. Cliquez pour agrandir.</p><div class="gal"><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Driving_school_car_during_the_course_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1920px-Driving_school_car_during_the_course_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg" href="javascript:void(0)" aria-label="Voir photo 1" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Driving_school_car_during_the_course_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1920px-Driving_school_car_during_the_course_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg" alt="Sté Mehbi Ikhouan Auto École photo 1" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/6/68/Driving_school_%E2%80%93_Preview_%28Sergej_Majboroda_via_Poly_Haven%29.png" href="javascript:void(0)" aria-label="Voir photo 2" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Driving_school_%E2%80%93_Preview_%28Sergej_Majboroda_via_Poly_Haven%29.png" alt="Sté Mehbi Ikhouan Auto École photo 2" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Super_Starz_Auto_Driving_School_Brooklyn_sign.jpg/1920px-Super_Starz_Auto_Driving_School_Brooklyn_sign.jpg" href="javascript:void(0)" aria-label="Voir photo 3" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Super_Starz_Auto_Driving_School_Brooklyn_sign.jpg/1920px-Super_Starz_Auto_Driving_School_Brooklyn_sign.jpg" alt="Sté Mehbi Ikhouan Auto École photo 3" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1920px-The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg" href="javascript:void(0)" aria-label="Voir photo 4" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1920px-The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg" alt="Sté Mehbi Ikhouan Auto École photo 4" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Warszawska_Street._Poland.jpg/1920px-The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Warszawska_Street._Poland.jpg" href="javascript:void(0)" aria-label="Voir photo 5" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Warszawska_Street._Poland.jpg/1920px-The_car_of_the_driving_school_in_Tomasz%C3%B3w_Mazowiecki%2C_Warszawska_Street._Poland.jpg" alt="Sté Mehbi Ikhouan Auto École photo 5" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://images.unsplash.com/photo-1544620347-cfedf1a57fed?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" href="javascript:void(0)" aria-label="Voir photo 6" data-reveal><img src="https://images.unsplash.com/photo-1544620347-cfedf1a57fed?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" alt="Sté Mehbi Ikhouan Auto École photo 6" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://images.unsplash.com/photo-1489824904134-2f4b5a4c9c45?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" href="javascript:void(0)" aria-label="Voir photo 7" data-reveal><img src="https://images.unsplash.com/photo-1489824904134-2f4b5a4c9c45?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" alt="Sté Mehbi Ikhouan Auto École photo 7" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://images.unsplash.com/photo-1517420879524-86d64ac2f339?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" href="javascript:void(0)" aria-label="Voir photo 8" data-reveal><img src="https://images.unsplash.com/photo-1517420879524-86d64ac2f339?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" alt="Sté Mehbi Ikhouan Auto École photo 8" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" href="javascript:void(0)" aria-label="Voir photo 9" data-reveal><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" alt="Sté Mehbi Ikhouan Auto École photo 9" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Campbell_Interurban_Press_1919-05-16_%28IA_cacblm_000575%29.pdf/page1-960px-Campbell_Interurban_Press_1919-05-16_%28IA_cacblm_000575%29.pdf.jpg" href="javascript:void(0)" aria-label="Voir photo 10" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Campbell_Interurban_Press_1919-05-16_%28IA_cacblm_000575%29.pdf/page1-960px-Campbell_Interurban_Press_1919-05-16_%28IA_cacblm_000575%29.pdf.jpg" alt="Sté Mehbi Ikhouan Auto École photo 10" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Le_Th%C3%A9%C3%A2tre_Fran%C3%A7ais_d%27Amerique_-_its_beginnings%2C_its_development_%28IA_letheatrefrancai00yorsiala%29.pdf/page1-500px-Le_Th%C3%A9%C3%A2tre_Fran%C3%A7ais_d%27Amerique_-_its_beginnings%2C_its_development_%28IA_letheatrefrancai00yorsiala%29.pdf.jpg" href="javascript:void(0)" aria-label="Voir photo 11" data-reveal><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Le_Th%C3%A9%C3%A2tre_Fran%C3%A7ais_d%27Amerique_-_its_beginnings%2C_its_development_%28IA_letheatrefrancai00yorsiala%29.pdf/page1-500px-Le_Th%C3%A9%C3%A2tre_Fran%C3%A7ais_d%27Amerique_-_its_beginnings%2C_its_development_%28IA_letheatrefrancai00yorsiala%29.pdf.jpg" alt="Sté Mehbi Ikhouan Auto École photo 11" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a><a data-lb="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" href="javascript:void(0)" aria-label="Voir photo 12" data-reveal><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#9a9b26%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#2b407e%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#73c156%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ESt%C3%A9%20Mehbi%20Ikhouan%20Auto%20%C3%89cole%3C/text%3E%3C/svg%3E" alt="Sté Mehbi Ikhouan Auto École photo 12" data-fb="https://images.unsplash.com/photo-1449965408869-eefa6644fcf8?w=1400&amp;q=85&amp;auto=format&amp;fit=crop" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Voir</span></a></div></div></section><section id="avis"><div class="wrap"><h2 class="h2">Avis</h2><div class="tgrid"></div></div></section><section id="faq"><div class="wrap"><h2 class="h2">FAQ</h2><div class="faqs"></div></div></section><section id="contact"><div class="wrap"><h2 class="h2">Contact</h2><div class="contact"><div class="box" data-reveal><b>Sté Mehbi Ikhouan Auto École</b><div style="margin-top:8px;color:var(--mut);line-height:1.8">V3VM+9MV, Khouribga<br>Khouribga</div><div style="margin-top:10px"><b>Téléphone</b><div style="color:var(--mut)"><a href="tel:+212523498689">+212523498689</a></div></div><div style="margin-top:10px"><a href="https://www.google.com/maps/search/V3VM+9MV,+Khouribga" target="_blank" rel="noopener">Ouvrir sur Google Maps</a></div><div class="row"><a class="btn acc" href="tel:+212523498689">Appeler</a><a class="btn" href="https://wa.me/212523498689?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations." target="_blank" rel="noopener">WhatsApp</a></div></div><div class="box form" data-reveal><div class="k">Demande rapide</div><form id="qform"><input name="name" placeholder="Nom" required><input name="phone" placeholder="Téléphone" required><select name="need"><option>Je veux un devis</option><option>Je veux réserver</option><option>J'ai une question</option></select><textarea name="msg" placeholder="Votre message"></textarea><button type="submit">Envoyer</button></form></div></div></div></section><footer style="padding:34px 6vw;color:var(--mut);border-top:1px solid var(--line)"><div class="wrap">© 2026 Sté Mehbi Ikhouan Auto École · Khouribga</div></footer><div id="lb" aria-hidden="true"><button type="button" aria-label="Fermer">Fermer</button><img alt="Agrandissement"></div><script>
+(function(){
+  try{
+    // Only enable JS-scoped animations if this script runs correctly.
+    // If anything throws later, we remove the class so the page stays readable.
+    document.documentElement.classList.add('js');
+
+    const q = (s,el=document)=>el.querySelector(s);
+    const qa = (s,el=document)=>Array.from(el.querySelectorAll(s));
+
+    // Layout fingerprint (per-business visual variation without breaking templates)
+    try{
+      const title = document.title || '';
+      const meta = q('meta[name="description"]');
+      const desc = meta && meta.content ? meta.content : '';
+      const body = document.body;
+      let seed = '';
+      if(body && body.dataset && body.dataset.seed){ seed = String(body.dataset.seed); }
+      if(!seed){ seed = (title + '|' + desc).slice(0, 300); }
+      let h = 0;
+      for(let i=0;i<seed.length;i++){ h = ((h<<5)-h) + seed.charCodeAt(i); h |= 0; }
+      const v = Math.abs(h) % 9;
+      const cls = 'layout-v' + v;
+      if(body){
+        body.classList.add(cls);
+        body.dataset.layout = cls;
+      }
+      // Section order & keep list (from real-time research)
+      try{
+        const main = q('main');
+        const normalize = (s)=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+        const alias = {
+          hero: ['hero','home','accueil','welcome'],
+          about: ['about','apropos','a propos','histoire','story','mission'],
+          services: ['services','prestations','soins','expertise','offres'],
+          menu: ['menu','carte','plats','boissons'],
+          gallery: ['gallery','galerie','photos','portfolio','realisations'],
+          testimonials: ['avis','temoignages','testimonials','reviews','clients'],
+          stats: ['stats','chiffres','numbers','compteurs'],
+          pricing: ['prix','tarifs','pricing','plans','abonnement'],
+          faq: ['faq','questions','q a','q&a'],
+          team: ['equipe','team','staff'],
+          process: ['process','processus','etapes','method'],
+          blog: ['blog','news','actualite','articles'],
+          map: ['map','carte','itineraire','localisation'],
+          contact: ['contact','rdv','reservation','booking','devis','appel','call']
+        };
+        const mapSection = (el)=>{
+          const raw = [
+            el.getAttribute('id')||'',
+            el.getAttribute('data-section')||'',
+            el.getAttribute('aria-label')||'',
+            (el.className||'')
+          ].join(' ');
+          const norm = normalize(raw);
+          for(const k in alias){
+            for(const w of alias[k]){
+              if(norm.includes(normalize(w))) return k;
+            }
+          }
+          return (el.getAttribute('id')||'').toLowerCase();
+        };
+        if(main){
+          let sections = Array.from(main.querySelectorAll('section'));
+          const orderList = Array.isArray(window.__sectionOrder) ? window.__sectionOrder.map(normalize) : [];
+          const keepList = Array.isArray(window.__sectionKeep) ? window.__sectionKeep.map(normalize) : [];
+          if(keepList.length){
+            const keepSet = new Set(keepList);
+            const always = new Set(['hero','contact']);
+            sections.forEach(sec=>{
+              const key = mapSection(sec);
+              if(key && !keepSet.has(key) && !always.has(key)){
+                sec.remove();
+              }
+            });
+            sections = Array.from(main.querySelectorAll('section'));
+          }
+          if(orderList.length){
+            const orderIdx = new Map(orderList.map((k,i)=>[k,i]));
+            const mapped = sections.map((el,idx)=>({el, idx, key: mapSection(el)}));
+            mapped.sort((a,b)=>{
+              const ai = orderIdx.has(a.key) ? orderIdx.get(a.key) : (1000 + a.idx);
+              const bi = orderIdx.has(b.key) ? orderIdx.get(b.key) : (1000 + b.idx);
+              return ai - bi;
+            });
+            mapped.forEach(o=>main.appendChild(o.el));
+          }else if(sections.length > 3){
+            // Fallback shuffle (keeps hero first, contact last)
+            const hero = sections[0];
+            const rest = sections.slice(1);
+            const tailIds = ['contact','rdv','reservation','booking','devis'];
+            const middle = [];
+            const tail = [];
+            rest.forEach(s=>{
+              const id = (s.getAttribute('id')||'').toLowerCase();
+              if(tailIds.includes(id)) tail.push(s);
+              else middle.push(s);
+            });
+            let seedNum = Math.abs(h) || 123456;
+            const rnd = ()=>{ seedNum = (seedNum * 1664525 + 1013904223) >>> 0; return seedNum / 4294967296; };
+            for(let i=middle.length-1;i>0;i--){
+              const j = Math.floor(rnd()*(i+1));
+              const tmp = middle[i]; middle[i]=middle[j]; middle[j]=tmp;
+            }
+            const ordered = [hero, ...middle, ...tail];
+            ordered.forEach(el=>main.appendChild(el));
+          }
+        }
+      }catch(_e){}
+      // Optional section trimming for extra uniqueness (never removes contact)
+      try{
+        if(body){
+          const vcls = body.dataset.layout || '';
+          const drop = (id)=>{
+            const el = q('#'+id);
+            if(el && el.tagName && el.tagName.toLowerCase()==='section'){ el.remove(); }
+          };
+          if(vcls === 'layout-v2'){ drop('faq'); }
+          if(vcls === 'layout-v3'){ drop('avis'); }
+          if(vcls === 'layout-v4'){ drop('gallery'); drop('galerie'); }
+          if(vcls === 'layout-v5'){ drop('stats'); }
+          if(vcls === 'layout-v6'){ drop('team'); }
+          if(vcls === 'layout-v7'){ drop('process'); }
+          if(vcls === 'layout-v8'){ drop('pricing'); drop('tarifs'); }
+        }
+      }catch(_e){}
+    }catch(_e){}
+
+    // Mobile nav
+    const burger = q('[data-burger]');
+    const nav = q('[data-nav]');
+    if(burger && nav){
+      burger.addEventListener('click', ()=>{
+        nav.classList.toggle('open');
+        burger.setAttribute('aria-expanded', nav.classList.contains('open') ? 'true':'false');
+      });
+      qa('a[href^="#"]', nav).forEach(a=>a.addEventListener('click', ()=>{
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }));
+    }
+
+    // Reveal on scroll (safe fallback if IntersectionObserver isn't available)
+    const reveals = qa('[data-reveal]');
+    if(reveals.length){
+      if('IntersectionObserver' in window){
+        const io = new IntersectionObserver((entries)=>{
+          entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+        }, {threshold: 0.12});
+        reveals.forEach(el=>io.observe(el));
+      }else{
+        reveals.forEach(el=>el.classList.add('in'));
+      }
+    }
+
+    // Accordions
+    qa('[data-acc]').forEach(acc=>{
+      acc.addEventListener('click', ()=>{
+        const item = acc.closest('[data-acc-item]');
+        const opened = item.classList.toggle('open');
+        const panel = q('[data-acc-panel]', item);
+        if(panel){ panel.style.maxHeight = opened ? panel.scrollHeight+'px' : '0px'; }
+      });
+    });
+
+    // Tabs
+    qa('[data-tabs]').forEach(root=>{
+      const btns = qa('[data-tab]', root);
+      const panes = qa('[data-pane]', root);
+      const activate = (id)=>{
+        btns.forEach(b=>b.classList.toggle('on', b.getAttribute('data-tab')===id));
+        panes.forEach(p=>p.classList.toggle('on', p.getAttribute('data-pane')===id));
+      };
+      btns.forEach(b=>b.addEventListener('click', ()=>activate(b.getAttribute('data-tab'))));
+      if(btns[0]) activate(btns[0].getAttribute('data-tab'));
+    });
+
+    // Lightbox
+    const lb = q('#lb');
+    const lbImg = q('#lb img');
+    const lbClose = q('#lb button');
+    if(lb && lbImg){
+      qa('[data-lb]').forEach(el=>{
+        el.addEventListener('click', ()=>{
+          const im = el.querySelector('img');
+          const src = (im && (im.currentSrc || im.src)) || el.getAttribute('data-lb');
+          if(!src) return;
+          lbImg.src = src;
+          lb.classList.add('on');
+        });
+      });
+      const close = ()=>{ lb.classList.remove('on'); lbImg.src=''; };
+      if(lbClose) lbClose.addEventListener('click', close);
+      lb.addEventListener('click', (e)=>{ if(e.target===lb) close(); });
+      document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') close(); });
+    }
+
+    // Image fallback (when a remote image is blocked/expired)
+    // Supports multiple fallbacks via: data-fb="url1|url2"
+    qa('img[data-fb]').forEach(img=>{
+      const raw = (img.getAttribute('data-fb')||'').trim();
+      if(!raw) return;
+      const list = raw.split('|').map(s=>s.trim()).filter(Boolean);
+      if(!list.length) return;
+      img.addEventListener('error', ()=>{
+        let i = parseInt(img.getAttribute('data-fbi')||'0', 10);
+        while(i < list.length && (!list[i] || list[i] === img.getAttribute('src'))){ i++; }
+        if(i >= list.length) return;
+        img.setAttribute('data-fbi', String(i+1));
+        img.src = list[i];
+      });
+    });
+
+    // Background image fallback (hero/media blocks)
+    // Usage: <div class="hbg" data-bg="url1|url2|..."></div>
+    // We probe URLs sequentially with an Image() to detect failures, then set backgroundImage.
+    qa('[data-bg]').forEach(el=>{
+      const raw = (el.getAttribute('data-bg')||'').trim();
+      if(!raw) return;
+      const list = raw.split('|').map(s=>s.trim()).filter(Boolean);
+      if(!list.length) return;
+      let idx = 0;
+      const setBg = (u)=>{
+        const safe = String(u||'').replace(/['"]/g, (m)=> m==="'" ? "%27" : "%22");
+        el.style.backgroundImage = "url('" + safe + "')";
+      };
+      // Paint something immediately; if it fails, the probe will replace it.
+      try{ if(!el.style.backgroundImage) setBg(list[0]); }catch(e){}
+      const probe = ()=>{
+        if(idx >= list.length) return;
+        const u = list[idx++];
+        if(!u) return probe();
+        const img = new Image();
+        img.onload = ()=>{ try{ setBg(u); }catch(e){} };
+        img.onerror = ()=>{ probe(); };
+        img.src = u;
+      };
+      probe();
+    });
+
+    // Header shadow on scroll
+    const header = q('header');
+    if(header){
+      const onScroll = ()=>header.classList.toggle('sc', window.scrollY>8);
+      window.addEventListener('scroll', onScroll, {passive:true});
+      onScroll();
+    }
+  }catch(e){
+    try{ document.documentElement.classList.remove('js'); }catch(_e){}
+  }
+})();
+(function(){  const f=document.getElementById('qform');  if(!f) return;  const wa='https://wa.me/212523498689?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations.'.split('?')[0];  f.addEventListener('submit', (e)=>{    e.preventDefault();    const fd=new FormData(f);    const msg=`Bonjour, ${fd.get('need')}\nNom: ${fd.get('name')}\nTel: ${fd.get('phone')}\nMessage: ${fd.get('msg')||''}`;    window.open(wa + '?text=' + encodeURIComponent(msg), '_blank');  });})();</script></body></html>
